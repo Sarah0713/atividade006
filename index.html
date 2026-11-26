@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GelatoArt Repositor</title>
+  <meta name="description" content="Sistema de estoque e pedidos da sorveteria para vendedores e entregadores de campo.">
+  <meta name="theme-color" content="#e91e63">
+
+  <!-- Otimização de carregamento -->
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+  <link rel="preload" href="style.css" as="style">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>🍦 GelatoArt Repositor</h1>
+    <span id="status-rede" class="status online">Online</span>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Alertas</h2>
+      <button id="btn-alertas" class="btn btn-secundario min-44" type="button">
+        Ativar Alertas de Reposição
+      </button>
+      <p id="msg-alertas" class="mensagem" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="card">
+      <h2>Reposição de Sorvetes</h2>
+
+      <form id="form-reposicao" novalidate>
+        <label for="responsavel">Responsável</label>
+        <input id="responsavel" name="responsavel" type="text" class="min-44"
+               placeholder="Seu nome" required autocomplete="name">
+
+        <label for="ponto">Ponto de venda / Cliente</label>
+        <input id="ponto" name="ponto" type="text" class="min-44"
+               placeholder="Ex.: Praça Central" required>
+
+        <label for="sabor">Sabor</label>
+        <select id="sabor" name="sabor" class="min-44" required>
+          <option value="">Selecione...</option>
+          <option>Chocolate</option>
+          <option>Morango</option>
+          <option>Creme</option>
+          <option>Flocos</option>
+          <option>Limão</option>
+          <option>Coco</option>
+          <option>Napolitano</option>
+          <option>Doce de Leite</option>
+        </select>
+
+        <label for="embalagem">Embalagem</label>
+        <select id="embalagem" name="embalagem" class="min-44" required>
+          <option value="">Selecione...</option>
+          <option>Pote 2L</option>
+          <option>Pote 5L</option>
+          <option>Balde 10L</option>
+          <option>Picolé (caixa)</option>
+        </select>
+
+        <label for="quantidade">Quantidade</label>
+        <input id="quantidade" name="quantidade" type="number" class="min-44"
+               min="1" inputmode="numeric" placeholder="0" required>
+
+        <label for="obs">Observações</label>
+        <input id="obs" name="obs" type="text" class="min-44"
+               placeholder="Opcional">
+
+        <button type="submit" class="btn btn-primario min-44">
+          Registrar Reposição
+        </button>
+      </form>
+      <p id="msg-form" class="mensagem" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="card">
+      <h2>Pedidos registrados</h2>
+      <ul id="lista" class="lista"></ul>
+      <button id="btn-limpar" class="btn btn-perigo min-44" type="button">
+        Limpar histórico
+      </button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

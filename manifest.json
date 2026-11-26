@@ -1,0 +1,20 @@
+{
+    "name": "GelatoArt Repositor — Estoque e Pedidos da Sorveteria",
+    "short_name": "GelatoArt",
+    "description": "Sistema de estoque e pedidos para vendedores e entregadores de campo.",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#fff8fb",
+    "theme_color": "#e91e63",
+    "lang": "pt-BR",
+    "icons": [
+      {
+        "src": "icon.svg",
+        "sizes": "any",
+        "type": "image/svg+xml",
+        "purpose": "any"
+      }
+    ]
+  }
